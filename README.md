@@ -72,8 +72,8 @@ Sokoon follows a client-server architecture with four layers:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/amaan051003/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/amaan051003/SOKOON
+cd SOKOON
 ```
 
 ### 2. Set up the backend
